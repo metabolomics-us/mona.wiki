@@ -17,4 +17,3 @@ $ git clone https://fiehnlab@bitbucket.org/fiehnlab/mona.git/wiki
 This wiki uses the [Markdown](http://daringfireball.net/projects/markdown/) syntax.
 
 
-[TOC]
