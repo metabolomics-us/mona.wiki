@@ -29,6 +29,8 @@ Note that there is no returned data from the server, but it returns a response c
 
 ## Uploading the data ##
 
-Now that you received your access token, you can submit your file like this
+Now that you received your access token, you can submit your MoNA JSON file `mona-example.json` using:
 
-TODO
+```bash
+curl -X POST -H 'Content-Type:application/json' -H 'Accept:application/json' -H "X-Auth-Token: $ACCESS_TOKEN" --data-binary @mona-example.json http://mona.fiehnlab.ucdavis.edu/rest/spectra/batch/save
+```
