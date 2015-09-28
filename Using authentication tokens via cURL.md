@@ -3,7 +3,7 @@
 If you would like to submit data to the system, and your data is already in the official MoNa Record format, this is a quick tutorial how todo this.
 
 
-## Using bash ##
+## Using bash, to generate an authentification token ##
 
 
 Using Bash, begin by defining variables for your MoNA credentials:
@@ -26,3 +26,9 @@ curl -v -X POST -H "Content-Type: application/json" -H "X-Auth-Token: $ACCESS_TO
 ```
 
 Note that there is no returned data from the server, but it returns a response code 200.
+
+## Uploading the data ##
+
+Now that you received your access token, you can submit your file like this
+
+TODO
