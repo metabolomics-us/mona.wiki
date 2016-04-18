@@ -1,4 +1,4 @@
-# Submitting data to MoNa utilizing the command line #
+# Submitting data to MoNA utilizing the command line #
 
 If you would like to submit data to the system, and your data is already in the official MoNa Record format, this is a quick tutorial how todo this.
 
