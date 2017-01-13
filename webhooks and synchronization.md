@@ -24,7 +24,12 @@ Please ensure you are providing your authentification information!
 
 This should look something like this:
 
+```
+#!bash
+
 curl -H "Content-Type: application/json" -H "Accept: application/json" http://mona.fiehnlab.ucdavis.edu/rest/webhooks -X POST -d '{ "name": "hook", "url": "http://localhost:9999/webhook", "description": "a simple hook for testing" }' -H "Authorization: Bearer "my token""
+
+```
 
 
 As response you will receive your created web hook. The name has to be unique across all web hooks.
@@ -39,7 +44,12 @@ method: DELETE
 
 This should look something like this:
 
+```
+#!bash
+
 curl -H "Content-Type: application/json" -H "Accept: application/json" http://mona.fiehnlab.ucdavis.edu/rest/webhooks/hook -X DELETE -H "Authorization: Bearer "secret admin token"
+
+```
 
 
 ## Responding to triggered events ##
