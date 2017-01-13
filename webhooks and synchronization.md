@@ -6,7 +6,60 @@ To register a webhook, you have to utilize the REST api at this point in time.
 
 ## Register ##
 
+To register a web hook, please utilize curl to call the API and send the following envelop with it
+
+url: http://mona.fiehnlab.ucdavis.edu/rest/webhooks
+
+method: POST
+
+data:
+
+{
+    "name": "hook abc",
+    "url": "http://localhost:9999/webhook",
+    "description": "a simple hook for testing"
+}
+
+Please ensure you are providing your authentification information!
+
+This should look something like this:
+
+curl -H "Content-Type: application/json" -H "Accept: application/json" http://mona.fiehnlab.ucdavis.edu/rest/webhooks -X POST -d '{ "name": "hook", "url": "http://localhost:9999/webhook", "description": "a simple hook for testing" }' -H "Authorization: Bearer "my token""
+
+
+As response you will receive your created web hook. The name has to be unique across all web hooks.
+
 ## Unregister ##
+
+to unregister your web hook, you will have to provide an admin token and execute a DELETE request
+
+url: http://mona.fiehnlab.ucdavis.edu/rest/webhooks/<NAME>
+
+method: DELETE
+
+This should look something like this:
+
+curl -H "Content-Type: application/json" -H "Accept: application/json" http://mona.fiehnlab.ucdavis.edu/rest/webhooks/hook -X DELETE -H "Authorization: Bearer "secret admin token"
+
+
+## Responding to triggered events ##
+
+MoNa, will automatically call your url, every time one for the following events occurs:
+
+* add - registers a new spectrum in your system
+* delete - notifies you that this spectrum was deleted from the main system and deletes it from your system
+* update - notifies you that a spectrum was update and updates it in your system
+
+This call will be done as a GET request and will add the following information to your url:
+
+* the ID of the spectrum which was modified
+* the TYPE of event
+
+In our example the invoked URL is going to look like this:
+
+http://localhost:9999/webhook?id=ID&type=TYPE
+
+The actual implementation what your system is going todo, will be depend on you.
 
 # Master/Slave synchronization #
 
@@ -16,11 +69,7 @@ MoNa allow to synchronize all it's slaves to the main master, utilizing it's web
 
 please register your publicly reachable server on the main server as a web hooks. You will now receive all future updates automatically. 
 
-Currently we support the following events:
-
-* add - registers a new spectrum in your system
-* delete - notifies you that this spectrum was deleted from the main system and deletes it from your system
-* update - notifies you that a spectrum was update and updates it in your system
+To simplify this process, mona provides th
 
 Since you most likely are synchronizing against an existing server, you might want to have all the initial data. You can easily get these, using the build in pull system from MoNa
 
