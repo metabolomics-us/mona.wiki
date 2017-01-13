@@ -90,7 +90,7 @@ The following variables have to be updated/added
 Please don't forget to add the -D in front of them, or you will receive error messages during startup.
 
 ```
-#!yml
+#!yaml
 
   webhooks:
     image: eros.fiehnlab.ucdavis.edu/mona-webhooks-server:latest
