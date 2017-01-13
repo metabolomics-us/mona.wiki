@@ -67,12 +67,29 @@ MoNa allow to synchronize all it's slaves to the main master, utilizing it's web
 
 ## Webhooks ##
 
-please register your publicly reachable server on the main server as a web hooks. You will now receive all future updates automatically. 
+please register your publicly reachable server on the main server as a web hook. You will now receive all future updates automatically. 
 
-To simplify this process, mona provides th
+The web hook url of your local MoNa server, will be the following: 
+
+http://<YOUR_IP_OR_NAME>:<PORT>/rest/webhooks/sync
 
 Since you most likely are synchronizing against an existing server, you might want to have all the initial data. You can easily get these, using the build in pull system from MoNa
 
 ## Pull endpoint ##
 
-Using the pull endpoint, permits you to download all spectra, which are registered in your remote master. If you like, you can limit these data, with a query, if you only want to populate your database from a subset
+Using the pull endpoint, permits you to download all spectra, which are registered in your remote master. If you like, you can limit these data, with a query, if you only want to populate your database from a subset of it's available data.
+
+to start a pull request, please utilize curl with the following options:
+
+method: POST
+
+url: http://<YOUR_IP_OR_NAME>:<PORT>/rest/webhooks/pull
+
+And provide your local administration token.
+
+If you like to utilize a custom query, please modify your url to look like this:
+
+
+url: http://<YOUR_IP_OR_NAME>:<PORT>/rest/webhooks/pull?query=metaData=q='name=="collision energy" and value=="50 eV"'
+
+This would now only pull the spectra, which match this query.
