@@ -63,7 +63,37 @@ The actual implementation what your system is going todo, will be depend on you.
 
 # Master/Slave synchronization #
 
-MoNa allow to synchronize all it's slaves to the main master, utilizing it's web-hooks or alternatively utilizing the pull endpoint.
+MoNa allow to synchronize all it's slaves to the main master, utilizing it's web-hooks to push notifications to every registered slave in the system. 
+Please be aware that every slave is only allowed to have 1 master, but can have an unlimited amount of slaves.
+
+## Defining the master to synchronize against ##
+
+By default the main MoNa website is registered as master, which is http://mona.fiehnlab.ucdavis.edu and it's port 80.
+
+To overwrite the value, you will need to modify the [docker-compose.yml](https://bitbucket.org/fiehnlab/mona/src/2c299714036727aa5d90d2aafd171fc4038a617c/backend/docker-compose.yml?at=origin%2Fmongo&fileviewer=file-view-default) file and edit the webhooks section.
+
+The following variables have to be updated/added
+
+* mona.rest.server.port
+* mona.rest.server.host 
+
+Please don't forget to add the -D in front of them, or you will receive error messages during startup.
+
+```
+#!yml
+
+  webhooks:
+    image: eros.fiehnlab.ucdavis.edu/mona-webhooks-server:latest
+
+    depends_on:
+      - proxy
+      - mongodb
+    entrypoint: ./wait-for-it.sh proxy:8080 -t 3600 --strict -- java -Xmx512m -XX:+UseParallelGC -Dspring.cloud.config.uri=http://config:1111 -Dspring.profiles.active=docker -Dmona.rest.server.host=mona.fiehnlab.ucdavis.edu -Dmona.rest.server.port=80 -jar *.jar
+    ports:
+    - "4440:4444"
+```
+
+Since MoNa is opensource, you can just fork the bitbucket repository, to get easy access to the required files and keep track of your custom changes.
 
 ## Webhooks ##
 
