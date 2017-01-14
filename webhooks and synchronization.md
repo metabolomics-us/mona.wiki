@@ -71,6 +71,19 @@ http://localhost:9999/webhook?id=ID&type=TYPE
 
 The actual implementation what your system is going todo, will be depend on you.
 
+## Triggering a webhook ##
+
+MoNa, will normally trigger webhooks automatically, when this is required of the system. If you would like to trigger webhooks for a specific id and event manually. This can be archived by invoking the following URL.
+
+method: POST
+
+url: http://<YOUR_IP_OR_NAME>:<PORT>/rest/webhooks/trigger/<ID>/<EVENT>
+
+And provide your local administration token.
+
+* ID is the id of the spectrum, you would like to trigger
+* EVENT is the event you would like to trigger. This can be add,update or delete
+
 # Master/Slave synchronization #
 
 MoNa allow to synchronize all it's slaves to the main master, utilizing it's web-hooks to push notifications to every registered slave in the system. 
