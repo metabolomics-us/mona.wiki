@@ -133,3 +133,22 @@ If you like to utilize a custom query, please modify your url to look like this:
 url: http://<YOUR_IP_OR_NAME>:<PORT>/rest/webhooks/pull?query=metaData=q='name=="collision energy" and value=="50 eV"'
 
 This would now only pull the spectra, which match this query.
+
+## Push endpoint ##
+
+MoNa also provides as PUSH endpoint, to push all the spectra on a master, to all it's registered slaves. Please be aware that this endpoint should be used very carefully, since it can create a very high load on the master and the slaves.
+
+to start a push request, you need to invoke the following url:
+
+method: POST
+
+url: http://<YOUR_IP_OR_NAME>:<PORT>/rest/webhooks/push
+
+And provide your local administration token.
+
+If you like to utilize a custom query, please modify your url to look like this:
+
+
+url: http://<YOUR_IP_OR_NAME>:<PORT>/rest/webhooks/push?query=metaData=q='name=="collision energy" and value=="50 eV"'
+
+This would now only push the spectra, which match this query.
