@@ -1,3 +1,5 @@
+# MoNA Data Upload Requirements #
+
 MoNA is a mass spectral library and strives to provide only high quality spectral records.  
 
 In order to upload a spectral record to MoNA, the minimum requirements include a processed mass spectrum and a corresponding structure.  This structure can be represented as MOL data, an InChI code, a SMILES code, or an InChIKey.  MoNA uses this structure information to calculate useful compound properties as well as to validate the mass spectrum and provided metadata.
