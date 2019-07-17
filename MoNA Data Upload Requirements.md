@@ -109,3 +109,221 @@ PK$PEAK: m/z int. rel.int.
   ...
 //
 ```
+
+and as a MoNA JSON Record:
+
+```
+{
+    "id":"AU100601",
+    "compound":[
+        {
+            "metaData":[
+                {
+                    "category":"none",
+                    "computed":false,
+                    "hidden":false,
+                    "name":"SMILES",
+                    "value":"c1cc(ccc1N)S(=O)(=O)Nc2cncc(n2)Cl"
+                },
+                {
+                    "category":"external id",
+                    "computed":false,
+                    "hidden":false,
+                    "name":"cas",
+                    "value":"102-65-8"
+                },
+                {
+                    "category":"external id",
+                    "computed":false,
+                    "hidden":false,
+                    "name":"pubchem cid",
+                    "value":66890
+                },
+                {
+                    "category":"external id",
+                    "computed":false,
+                    "hidden":false,
+                    "name":"chemspider",
+                    "value":60252
+                },
+                {
+                    "category":"none",
+                    "computed":false,
+                    "hidden":false,
+                    "name":"InChI",
+                    "value":"InChI=1S/C10H9ClN4O2S/c11-9-5-13-6-10(14-9)15-18(16,17)8-3-1-7(12)2-4-8/h1-6H,12H2,(H,14,15)"
+                },
+                {
+                    "category":"none",
+                    "computed":false,
+                    "hidden":false,
+                    "name":"InChIKey",
+                    "value":"QKLPUVXBJHRFQZ-UHFFFAOYSA-N"
+                }
+            ],
+            "names":[
+                {
+                    "computed":false,
+                    "name":"Sulfaclozine",
+                    "score":0.0
+                },
+                {
+                    "computed":false,
+                    "name":"4-amino-N-(6-chloropyrazin-2-yl)benzenesulfonamide",
+                    "score":0.0
+                }
+            ]
+        }
+    ],
+    "metaData":[
+        {
+            "category":"none",
+            "computed":false,
+            "hidden":false,
+            "name":"author",
+            "value":"Nikiforos Alygizakis, Anna Bletsou, Nikolaos Thomaidis, University of Athens"
+        },
+        {
+            "category":"none",
+            "computed":false,
+            "hidden":false,
+            "name":"license",
+            "value":"CC BY"
+        },
+        {
+            "category":"none",
+            "computed":false,
+            "hidden":false,
+            "name":"copyright",
+            "value":"Copyright (C) 2015 Department of Chemistry, University of Athens"
+        },
+        {
+            "category":"none",
+            "computed":false,
+            "hidden":false,
+            "name":"exact mass",
+            "value":284.0135
+        },
+        {
+            "category":"none",
+            "computed":false,
+            "hidden":false,
+            "name":"instrument",
+            "value":"Bruker maXis Impact"
+        },
+        {
+            "category":"none",
+            "computed":false,
+            "hidden":false,
+            "name":"instrument type",
+            "value":"LC-ESI-QTOF"
+        },
+        {
+            "category":"none",
+            "computed":false,
+            "hidden":false,
+            "name":"ms level",
+            "value":"MS2"
+        },
+        {
+            "category":"none",
+            "computed":false,
+            "hidden":false,
+            "name":"ionization",
+            "value":"ESI"
+        },
+        {
+            "category":"none",
+            "computed":false,
+            "hidden":false,
+            "name":"fragmentation mode",
+            "value":"CID"
+        },
+        {
+            "category":"none",
+            "computed":false,
+            "hidden":false,
+            "name":"collision energy",
+            "value":"Ramp 21.1-31.6 eV"
+        },
+        {
+            "category":"none",
+            "computed":false,
+            "hidden":false,
+            "name":"resolution",
+            "value":35000
+        },
+        {
+            "category":"none",
+            "computed":false,
+            "hidden":false,
+            "name":"column",
+            "value":"Acclaim RSLC C18 2.2um, 2.1x100mm, Thermo"
+        },
+        {
+            "category":"none",
+            "computed":false,
+            "hidden":false,
+            "name":"flow gradient",
+            "value":"99/1 at 0-1 min, 61/39 at 3 min, 0.1/99.9 at 14-16 min, 99/1 at 16.1-20 min"
+        },
+        {
+            "category":"none",
+            "computed":false,
+            "hidden":false,
+            "name":"flow rate",
+            "value":"200 uL/min at 0-3 min, 400 uL/min at 14 min, 480 uL/min at 16-19 min, 200 uL/min at 19.1-20 min"
+        },
+        {
+            "category":"none",
+            "computed":false,
+            "hidden":false,
+            "name":"retention time",
+            "value":"4.6 min"
+        },
+        {
+            "category":"none",
+            "computed":false,
+            "hidden":false,
+            "name":"solvent a",
+            "value":"water with 0.01% formic acid and 5mM ammonium formate"
+        },
+        {
+            "category":"none",
+            "computed":false,
+            "hidden":false,
+            "name":"solvent b",
+            "value":"90:10 methanol:water with 0.01% formic acid and 5mM ammonium formate"
+        },
+        {
+            "category":"none",
+            "computed":false,
+            "hidden":false,
+            "name":"ionization mode",
+            "value":"positive"
+        },
+        {
+            "category":"none",
+            "computed":false,
+            "hidden":false,
+            "name":"precursor m/z",
+            "value":285.0208
+        },
+        {
+            "category":"none",
+            "computed":false,
+            "hidden":false,
+            "name":"precursor type",
+            "value":"[M+H]+"
+        }
+    ],
+    "spectrum":"53.0389:0.594951 54.0333:0.566811 55.0178:0.522592 60.0552:0.542692 65.0382:3.822962 66.0423:0.506512 68.049:7.963499 78.0333:0.727609 79.0177:1.057244 92.0498:7.702203 93.0532:0.731629 96.0443:0.623091 108.0457:12.172375 109.0483:1.181862 110.0609:4.904325 120.0562:3.095353 130.0172:5.656054 132.0138:1.515517 156.0118:100.000000 157.015:8.884065 158.008:3.891301 174.0228:0.751729 184.0757:0.619071 191.9647:0.590931 219.0438:0.723589 285.0221:3.694324 287.0184:0.840167",
+    "submitter":{
+        "id":"MassBank-AU",
+        "emailAddress":"massbank@massbank.eu",
+        "firstName":"Nikolaos",
+        "lastName":"Thomaidis",
+        "institution":"University of Athens"
+    }
+}
+```
