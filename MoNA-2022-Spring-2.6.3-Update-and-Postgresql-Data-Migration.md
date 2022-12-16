@@ -37,7 +37,7 @@
     - Springfox was also deprecated and did not work well with the latest Swagger-UI changes so Spring Docs OpenAPI was the logical thing to implement
 - Added new Adduct to adducts list
 - LipidBlast 2022 Library will now be tagged with 'In-Silico'
-    - Fixes issue: BLAH BLAH BLAH
+    - Fixes issue: https://github.com/metabolomics-us/mona/issues/65
 - Added new Documentation to Github Wiki Pages
 - Added new Documentation for new Spring Filter and cURL querying systems
 - Various Angular fixes to support new or changed APIs
