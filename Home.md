@@ -12,7 +12,7 @@ The wiki itself is actually a git repository, which means you can clone it, edit
 Go ahead and try:
 
 ```
-$ git clone https://fiehnlab@bitbucket.org/fiehnlab/mona.git/wiki
+$ git clone https://github.com/metabolomics-us/mona.wiki.git
 ```
 This wiki uses the [Markdown](http://daringfireball.net/projects/markdown/) syntax.
 
